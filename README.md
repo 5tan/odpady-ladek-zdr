@@ -6,6 +6,7 @@ ical feed przekonwertowano z PDF przy użyciu LLM.
 * [https://bip.ladek.pl/wp-content/uploads/2023/01/HARMONOGRAM-LADEK-ZDROJ-01.07.2026-30.09.2026.pdf](https://bip.ladek.pl/wp-content/uploads/2023/01/HARMONOGRAM-LADEK-ZDROJ-01.07.2026-30.09.2026.pdf)
 * [https://bip.ladek.pl/wp-content/uploads/2023/01/LADEK-ZDROJ-HARMONOGRAM-PAZDZIERNIK-2026.pdf](https://bip.ladek.pl/wp-content/uploads/2023/01/LADEK-ZDROJ-HARMONOGRAM-PAZDZIERNIK-2026.pdf)
 * [https://ladek.pl/wp-content/uploads/LADEK-listopad-scaled.jpg](https://ladek.pl/wp-content/uploads/LADEK-listopad-scaled.jpg)
+* [https://www.com-d.pl/harmonogram-zbiorczy/ladek-zdroj-grudzien-2026-gmina](https://www.com-d.pl/harmonogram-zbiorczy/ladek-zdroj-grudzien-2026-gmina)
 
 | obręb | ical feed |
 | -- | -- |
